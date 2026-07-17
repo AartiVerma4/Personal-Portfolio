@@ -344,9 +344,8 @@ export default function App() {
               Hire Me
             </a>
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               download="Aarti_Verma_Resume.pdf"
-              onClick={() => setMenuOpen(false)}
               className="px-4 py-3 rounded-xl text-center text-sm font-600 transition-all"
               style={{
                 background: 'rgba(168,85,247,0.1)',
@@ -448,7 +447,7 @@ export default function App() {
               Get in Touch
             </a>
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               download="Aarti_Verma_Resume.pdf"
               className="px-8 py-3.5 rounded-xl font-600 text-sm transition-all hover:scale-105"
               style={{
